@@ -5,3 +5,7 @@
 12/28/15: Auto12_14 ; NxtGyro ; DriveMotors ; Teleop12_14 ; HangingArm  
   
 1/04/16: NxtGyro; DriveMotors; ResQTeleop; HangingArm; ftcOpModeRegister; All autonomous modes added; Auto12_14 deleted; 
+  
+1/05/16: All autonomous files updated; DriveMotors; NxtGyro deleted; UltrasonicGroup added  
+  
+1/06/16: 

@@ -8,4 +8,6 @@
   
 1/05/16: All autonomous files updated; DriveMotors; NxtGyro deleted; UltrasonicGroup added  
   
-1/06/16: 
+1/06/16: ProjectInfo added; All autonomous files updated ; DriveMotors; HangingArm; ResQTeleop; advUltrasonicSensor; entire SensorExamples folder deleted  
+  
+1/07/16: 

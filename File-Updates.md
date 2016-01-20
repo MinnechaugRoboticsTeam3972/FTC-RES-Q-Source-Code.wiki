@@ -10,4 +10,4 @@
   
 1/06/16: ProjectInfo added; All autonomous files updated ; DriveMotors; HangingArm; ResQTeleop; advUltrasonicSensor; entire SensorExamples folder deleted  
   
-1/07/16: 
+1/07/16: Autonomous Files deleted and replaced with one autonomous program; triangle class updated and moved to RobtFunctions/ 
